@@ -1,0 +1,33 @@
+3105 VIP UI - Build Instructions
+================================
+
+Requirements:
+- macOS with Xcode 16.x
+- iOS device / signing (or build unsigned)
+
+Open in Xcode:
+1. Unzip this folder.
+2. Open ThreeOneOSFive.xcodeproj
+3. Scheme: 3105 (shared scheme included)
+4. Set your Team / Signing in target settings (or build unsigned for testing).
+
+Build IPA from terminal (unsigned):
+  xcodebuild -project ThreeOneOSFive.xcodeproj -scheme 3105 -configuration Release \
+    -destination 'generic/platform=iOS' -derivedDataPath build \
+    CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+  mkdir -p Payload
+  cp -R build/Build/Products/Release/ThreeOneOSFive.app Payload/
+  zip -qry 3105-unsigned.ipa Payload
+
+Optional GitHub Actions:
+- .github/workflows/build-ipa.yml builds an unsigned IPA artifact on push/manual run.
+
+Optional background wallpaper:
+- Add an image named BackgroundWallpaper to Assets.xcassets to match the reference screenshot.
+  Without it, a premium dark gradient background is used.
+
+Notes:
+- Backend, database, API, backup and core functionality are unchanged.
+- New UI: Home (Free Fire Normal / Free Fire MAX), dedicated Mods page per game
+  (search + category filters + ready toggles), floating bottom navigation
+  (Home / Mods / Logs / Settings / Tools).
