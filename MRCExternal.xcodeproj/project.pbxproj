@@ -17,6 +17,10 @@
 		3105M210 /* MRCTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3105M110; };
 		3105M211 /* MRCLicenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3105M111; };
 		3105M212 /* MRCRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3105M112; };
+		3105M213 /* MRCFeatureStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3105M113; };
+		3105M214 /* MRCFeatureListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3105M114; };
+		3105M215 /* MRCInfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3105M115; };
+		3105M216 /* MRCGameSelectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3105M116; };
 		3105A203 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3105A023; };
 		3105A204 /* LogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3105A024; };
 		3105A205 /* Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3105A025; };
@@ -101,6 +105,10 @@
 		3105M110 /* MRCTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MRCTheme.swift; sourceTree = "<group>"; };
 		3105M111 /* MRCLicenseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MRCLicenseView.swift; sourceTree = "<group>"; };
 		3105M112 /* MRCRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MRCRootView.swift; sourceTree = "<group>"; };
+		3105M113 /* MRCFeatureStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MRCFeatureStore.swift; sourceTree = "<group>"; };
+		3105M114 /* MRCFeatureListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MRCFeatureListView.swift; sourceTree = "<group>"; };
+		3105M115 /* MRCInfoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MRCInfoView.swift; sourceTree = "<group>"; };
+		3105M116 /* MRCGameSelectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MRCGameSelectView.swift; sourceTree = "<group>"; };
 		3105A021 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		3105A023 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		3105A024 /* LogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogView.swift; sourceTree = "<group>"; };
@@ -248,6 +256,10 @@
 				3105M110 /* MRCTheme.swift */,
 				3105M111 /* MRCLicenseView.swift */,
 				3105M112 /* MRCRootView.swift */,
+				3105M113 /* MRCFeatureStore.swift */,
+				3105M114 /* MRCFeatureListView.swift */,
+				3105M115 /* MRCInfoView.swift */,
+				3105M116 /* MRCGameSelectView.swift */,
 			);
 			path = Features;
 			sourceTree = "<group>";
@@ -433,7 +445,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				3105M200, 3105M202, 3105M203, 3105M204, 3105M205,
-				3105M210, 3105M211, 3105M212,
+				3105M210, 3105M211, 3105M212, 3105M213, 3105M214, 3105M215, 3105M216,
 				3105A200, 3105A201, 3105A203, 3105A204,
 				3105A205, 3105A206, 3105A207, 3105A209,
 				3105A210, 3105A220, 3105A221, 3105A222, 3105A223,
