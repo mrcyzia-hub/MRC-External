@@ -85,7 +85,11 @@
         <key>UIApplicationSupportsMultipleScenes</key>
         <false/>
     </dict>
-    <key>UILaunchScreen</key>
+    <key>MRCLicenseServerURL</key>
+	<string></string>
+	<key>MRCEnforceAntiHook</key>
+	<false/>
+	<key>UILaunchScreen</key>
     <dict/>
     <key>UISupportedInterfaceOrientations</key>
     <array>

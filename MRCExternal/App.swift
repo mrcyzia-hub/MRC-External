@@ -36,7 +36,7 @@ struct MRCExternalApp: App {
         WindowGroup {
             ZStack {
                 PremiumBackground()
-                ContentView()
+                MRCRootView()
                     .environmentObject(appState)
                     .environmentObject(patchDraftCoordinator)
                     .environmentObject(fileOperationCoordinator)
